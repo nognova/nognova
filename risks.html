@@ -1,0 +1,150 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>المخاطر - نوج نوفا</title>
+<style>
+:root{--ink:#14181f;--navy:#102A66;--org:#D4501E;--sand:#f7f4ee;--line:#dcd5c7;--mut:#5c5648;--ok:#1f6f4a}
+*{margin:0;padding:0;box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Kufi Arabic","Cairo",Tahoma,Arial,sans-serif;
+color:var(--ink);background:#fff;line-height:1.75;font-size:17px;position:relative}
+body::before{content:'';position:fixed;inset:0;background:url(logo.png) center 45%/min(78vw,520px) no-repeat;opacity:.10;pointer-events:none;z-index:0}
+main,header,footer,.hero{position:relative;z-index:1}
+.brand img{height:64px;width:auto;vertical-align:middle;margin:0}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+section#calc{padding:0 20px}
+section#calc table{table-layout:fixed;font-size:14px}
+section#calc table th,section#calc table td{padding:7px 5px;word-break:break-word}
+header{background:var(--navy);color:#fff;padding:8px 0 6px;position:sticky;top:0;z-index:9}
+header .wrap{display:flex;flex-direction:column;align-items:center;gap:4px}
+.brand{display:flex;align-items:center;justify-content:center;gap:10px;direction:rtl}
+.brand .bn,.brand .bt{font-weight:700;font-size:24px;letter-spacing:.2px;color:#fff;line-height:1.25}
+.brand img{height:64px;width:auto;flex:0 0 auto}
+@media (max-width:520px){
+ nav{white-space:normal;overflow:visible;text-align:center;line-height:1.9}
+ nav a{font-size:12.5px;margin:0 4px;display:inline-block}
+ .brand{gap:7px;flex-wrap:nowrap}
+ .brand .bn,.brand .bt{font-size:16px;white-space:nowrap}
+ .brand img{height:44px}
+}
+nav{max-width:100%;text-align:center;line-height:1.9;white-space:normal}
+nav a{color:#dfe6f7;text-decoration:none;font-size:14px;margin-inline-start:12px;display:inline-block}
+nav a:hover{color:#fff;text-decoration:underline}
+.hero{background:linear-gradient(180deg,#102A66,#1b3a86);color:#fff;padding:44px 0 38px}
+.hero h1{font-size:29px;line-height:1.45;margin-bottom:14px}
+.hero p{font-size:18px;color:#e7ecf9;margin-bottom:10px}
+.hero ol.alt{list-style:none;counter-reset:alt;margin:0 0 10px;padding:0}
+.hero ol.alt li{counter-increment:alt;position:relative;font-size:17px;line-height:1.75;color:#e7ecf9;padding:0 34px 0 0;margin-bottom:8px}
+.hero ol.alt li::before{content:counter(alt);position:absolute;right:0;top:1px;width:24px;height:24px;border-radius:50%;background:#c08a3e;color:#fff;font-weight:700;font-size:14px;line-height:24px;text-align:center}
+.oath{background:#fff7ee;border:1.5px solid var(--org);border-radius:12px;padding:14px 16px;color:#8a2b12;font-weight:700;margin:18px 0}
+.btn{display:inline-block;background:var(--org);color:#fff;text-decoration:none;padding:12px 22px;border-radius:10px;font-weight:700;margin:8px 8px 0 0}
+.btn.alt{background:transparent;border:1.5px solid #fff;color:#fff}
+main{padding:34px 0 10px}
+section{margin-bottom:38px}
+h2{font-size:23px;color:var(--navy);margin-bottom:14px;border-bottom:1.5px solid var(--line);padding-bottom:8px}
+h3{font-size:18px;color:var(--org);margin:18px 0 8px}
+p{margin-bottom:12px}
+ul,ol{margin:0 20px 14px 0}
+li{margin-bottom:7px}
+table{width:100%;border-collapse:collapse;margin:12px 0 16px;font-size:15px}
+th,td{border:1px solid var(--line);padding:9px 10px;text-align:right;vertical-align:top}
+th{background:var(--navy);color:#fff;font-weight:700}
+tr:nth-child(even) td{background:#faf8f4}
+.card{background:var(--sand);border-radius:12px;padding:16px 18px;margin-bottom:14px}
+.card h3{margin-top:0}
+.risk{border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:14px}
+.risk .tag{display:inline-block;font-size:13px;background:#eef2fb;color:var(--navy);border-radius:20px;padding:2px 10px;margin-inline-end:6px}
+.risk .who{font-size:15px;color:var(--ok);font-weight:700}
+.note{background:#eef2fb;border-right:4px solid var(--navy);padding:12px 14px;border-radius:8px;font-size:16px;margin:14px 0}
+.warn{background:#fdf1ec;border-right:4px solid var(--org);padding:12px 14px;border-radius:8px;font-size:16px;margin:14px 0}
+footer{background:#0d1f4a;color:#c9d4ec;padding:26px 0;font-size:15px;margin-top:30px}
+footer a{color:#fff}
+.k{font-weight:700;color:var(--navy)}
+.src{font-size:14px;color:var(--mut)}
+.specs{font-size:15px;color:var(--mut);margin-top:8px}
+</style></head><body>
+<header><div class="wrap"><div class="brand"><span class="bn">نوج نوفا</span><img src="logo.png" alt="نوج نوفا"><span class="bt">إسكان رقمي</span></div><nav><a href="index.html">الفكرة</a><a href="packages.html">الباقات</a><a href="risks.html" style=color:#fff>المخاطر</a><a href="exit.html">الخروج والاسترداد</a><a href="register.html">سجّل اهتمامك</a></nav></div></header>
+
+<div class="hero"><div class="wrap">
+<h1>المخاطر مكشوفة، ومين بيتحمّل كل واحدة</h1>
+<p>12 خطر من سجل المخاطر. مكتوبين قبل ما تسجل، مش بعد ما تدفع. واللي مش مقاس مكتوب إنه مش مقاس.</p>
+</div></div>
+<main><div class="wrap">
+<section>
+<h2>اقرأ القاعدة الأولى</h2>
+<div class="note">فيه مخاطر «غير مقاسة»: يعني مفيش رقم بيقيسها، ومفيش عندنا بيانات كفاية. إحنا بنقول كده بدل ما نخترع رقم يطمنك. والمخاطر المالية بتتحملها الشركة والضامن، ومخاطر الموقع المادية تتحملها الشركة، ومفيش تأمين ولا تكافل في الهيكل.</div>
+</section>
+<section>
+<h2>الـ 12 خطر</h2>
+<div class="risk"><h3>1. الطاقة التنفيذية</h3>
+<p>المشروع محتاج 50 ألف وحدة في السنة في المرحلة الأولى، وده 31% من إنتاج القطاع الرسمي كله. شركة بتبدأ من الصفر واقعيًا تعمل 40 إلى 60 ألف وحدة في السنة على مستوى المشروع الكامل.</p>
+<p class="who">مين يتحمله: المشروع</p>
+<p><span class="tag">المؤشر المبكر</span> لو عدد المقاولين المؤهلين أقل من 4 مع نهاية الشهر الثالث، أو المنفذ في السنة الأولى أقل من نصف المستهدف.</p>
+<p><span class="tag">اللي بنعمله</span> تقسيم الأعمال على عدة مقاولين ومصانع بعقود إطار، وتأهيل مقاولين قبل أي تعاقد مع مشترٍ. ولو حصل تأخير، بنقولك قبل الميعاد ونمدّد مدة التسليم بقرار مكتوب، مش بنخفّض الجودة.</p></div>
+<div class="risk"><h3>2. دعم الموردين غير الموقّع</h3>
+<p>الهامش بيتحسن بدعم الموردين على السلع وعمالة التشطيب، ومفيش عقد دعم موقّع لحد الآن. من غير دعم، الهامش بيقرب من الصفر أو يبقى سالب.</p>
+<p class="who">مين يتحمله: المشروع</p>
+<p><span class="tag">المؤشر المبكر</span> لو مفيش عقد إطار موقّع مع مورد رئيسي قبل بدء التنفيذ.</p>
+<p><span class="tag">اللي بنعمله</span> بنشتري بعقود إطار بكميات وسقف سعر قبل كل مرحلة، وبنعلن أي تغيير في التكلفة قبل ما يتحوّل لزيادة على المشتري (والزيادة ممنوعة في العقد).</p></div>
+<div class="risk"><h3>3. غلو أسعار المواد والسعر المثبت</h3>
+<p>السعر مثبت بالمليون، والتكلفة بتتحرك مع أسعار المواد. الفرق ده بيتحمله المشروع.</p>
+<p class="who">مين يتحمله: المشروع</p>
+<p><span class="tag">المؤشر المبكر</span> ارتفاع أسعار الحديد أو الأسمنت أو العمالة فوق الاحتياطي المحسوب داخل الثمن.</p>
+<p><span class="tag">اللي بنعمله</span> احتياطي داخل الثمن، وشراء مواد كل مرحلة قبل بدئها (شراء أمامي)، ولو مادة تعذّرت أو تجاوزت احتياطيها، الخيار ليك: بديل مكافئ أو أفضل بموافقتك الكتابية، أو إلغاء كامل واسترداد.</p></div>
+<div class="risk"><h3>4. التمويل قبل البيع</h3>
+<p>المشروع بيحتاج تمويل قبل ما تبدأ الإيرادات، وأقصى احتياج بيحصل في السنة السابعة. الرقم في الدراسة الداخلية.</p>
+<p class="who">مين يتحمله: المشروع</p>
+<p><span class="tag">المؤشر المبكر</span> لو التزام التمويل مش موقّع قبل أول حفر.</p>
+<p><span class="tag">اللي بنعمله</span> مفيش بيع ولا حجز قبل الترخيص والتمويل. ولو التمويل ما اتقفلش، المشروع ما بيبدأش، وكل مبلغ اتدفع قبل الترخيص بيرجع كامل.</p></div>
+<div class="risk"><h3>5. تعثر المشتري</h3>
+<p>لو المشتري وقف عن السداد، فيه 3 أشهر مهلة بدون فوائد ولا غرامة، وبعدها الضامن بيتحرك.</p>
+<p class="who">مين يتحمله: الضامن: يحمل باقي المديونية عند التعثر أو الوفاة أو العجز، والوحدة تبقى للمشتري أو ورثته.</p>
+<p><span class="tag">المؤشر المبكر</span> تأخر قسطين متتاليين.</p>
+<p><span class="tag">اللي بنعمله</span> إخطار مكتوب، ثم مهلة 3 أشهر، ثم تفعيل الضمان، ثم خيار التنازل لبديل. مفيش فوائد تأخير ولا مبالغ بتتضاف.</p></div>
+<div class="risk"><h3>6. تأخر الترخيص</h3>
+<p>قبل ترخيص البناء مفيش بيع ولا حجز ولا تحصيل، بحسب المادة 15 من قانون حماية المستهلك 181 لسنة 2018.</p>
+<p class="who">مين يتحمله: المشروع</p>
+<p><span class="tag">المؤشر المبكر</span> أي تأخير في مسار الترخيص أو في تخصيص الأرض.</p>
+<p><span class="tag">اللي بنعمله</span> مفيش تحصيل قبل الترخيص، وأي مبلغ يُقبض قبله (وده مش المفروض يحصل) بيترد كامل في 7 أيام.</p></div>
+<div class="risk"><h3>7. الطلب غير المثبت</h3>
+<p>عدد الأسر اللي تقدر على 500 ألف قبل السنة الأولى غير معروف، ومفيش قياس عليه. أما الدخول فبالحجز 30 ألف، وشريحته أوسع بكتير وغير محسوبة برضه.</p>
+<p class="who">مين يتحمله: المشروع</p>
+<p><span class="tag">المؤشر المبكر</span> تسجيلات اهتمام قليلة أو تحويل ضعيف من الزيارة للتسجيل.</p>
+<p><span class="tag">اللي بنعمله</span> بنقيس كل أسبوع، وبنقول الأرقام زي ما هي. لو الطلب مش موجود، الفكرة بتتعدل أو تتوقف، مش بنلمّ أرقام.</p></div>
+<div class="risk"><h3>8. غياب سجل التنفيذ</h3>
+<p>شركة جديدة بلا مشاريع منفذة، وده بيأثر على ثقة الممول والجهات.</p>
+<p class="who">مين يتحمله: المشروع</p>
+<p><span class="tag">المؤشر المبكر</span> رفض تمويل أو تأجيل جهة بسبب غياب السجل.</p>
+<p><span class="tag">اللي بنعمله</span> شفافية كاملة في الأرقام والمخاطر، وشريك تنفيذ بسجل، وإعلان أي اتفاق قبل الاعتماد عليه.</p></div>
+<div class="risk"><h3>9. التركيز الجغرافي</h3>
+<p>موقع واحد كبير في 6 أكتوبر الجديدة. لو الأرض أو المرافق اتأخرت، المشروع كله بيتأخر.</p>
+<p class="who">مين يتحمله: المشروع</p>
+<p><span class="tag">المؤشر المبكر</span> أي تعطل في تخصيص الأرض أو المرافق.</p>
+<p><span class="tag">اللي بنعمله</span> مسار تخصيص مكتوب بمراحل، وخطة بديلة لمكان تاني بتتدرس لو التأخير زاد عن سنة.</p></div>
+<div class="risk"><h3>10. السمعة والحملة الإعلامية</h3>
+<p>مشروع بأسعار أقل من التكلفة بيثير شك، وده متوقع.</p>
+<p class="who">مين يتحمله: المشروع</p>
+<p><span class="tag">المؤشر المبكر</span> تعليقات تشكك في الأرقام بلا رد، أو أخبار مضللة.</p>
+<p><span class="tag">اللي بنعمله</span> بنرد بالأرقام ومصادرها، وبننشر تصحيح أي رقم غلط بنفسنا، وبنسيب النقد المنطقي ظاهر مش بنحذفه.</p></div>
+<div class="risk"><h3>11. المخاطر الشرعية</h3>
+<p>الصيغة بدون فوائد ومبنية على استصناع، ومحتاجة مراجعة شرعية معتمدة قبل التوقيع.</p>
+<p class="who">مين يتحمله: المشروع</p>
+<p><span class="tag">المؤشر المبكر</span> أي بند يتحوّل لشبهة في المراجعة.</p>
+<p><span class="tag">اللي بنعمله</span> مراجعة شرعية معتمدة قبل أي توقيع، وأي بند ما يتعتمدش بيتشال أو يتعدل. مفيش مراجع شرعي اعتمد المشروع لحد الآن.</p></div>
+<div class="risk"><h3>12. حظر البيع والتنازل</h3>
+<p>الوحدة ما تتنقلش لغيرك قبل سداد المديونية إلا بتنازل لبديل بتوقيع الأطراف الثلاثة.</p>
+<p class="who">مين يتحمله: المشتري: القيد على تصرفه حتى السداد.</p>
+<p><span class="tag">المؤشر المبكر</span> طلب تنازل أو بيع قبل السداد.</p>
+<p><span class="tag">اللي بنعمله</span> التنازل لبديل بموافقة الأطراف الثلاثة ونقل الالتزام، والثمن بينك وبين البديل حر.</p></div>
+
+</section>
+</div></main>
+
+
+<footer><div class="wrap">
+<p><b>نوج نوفا، إسكان رقمي</b>. صفحة عن فكرة قيد الدراسة، وليست إعلان بيع.</p>
+<p>لا تُعرض وحدات للبيع، ولا يُحصَّل أي مبلغ من أحد، ولا حجز، قبل استكمال الأرض والتمويل وترخيص البناء ومراجعة المحامي والمراجع الشرعي.</p>
+<p>ومراجعة المحامي لم تكتمل.</p>
+<p>جميع الحقوق محفوظة لشركة نوج نوفا.</p>
+<p>البريد: nognova.project@gmail.com</p>
+</div></footer>
+</body></html>

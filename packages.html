@@ -1,0 +1,86 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>الباقات - نوج نوفا</title>
+<style>
+:root{--ink:#14181f;--navy:#102A66;--org:#D4501E;--sand:#f7f4ee;--line:#dcd5c7;--mut:#5c5648;--ok:#1f6f4a}
+*{margin:0;padding:0;box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Kufi Arabic","Cairo",Tahoma,Arial,sans-serif;
+color:var(--ink);background:#fff;line-height:1.75;font-size:17px;position:relative}
+body::before{content:'';position:fixed;inset:0;background:url(logo.png) center 45%/min(78vw,520px) no-repeat;opacity:.10;pointer-events:none;z-index:0}
+main,header,footer,.hero{position:relative;z-index:1}
+.brand img{height:64px;width:auto;vertical-align:middle;margin:0}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+section#calc{padding:0 20px}
+section#calc table{table-layout:fixed;font-size:14px}
+section#calc table th,section#calc table td{padding:7px 5px;word-break:break-word}
+header{background:var(--navy);color:#fff;padding:8px 0 6px;position:sticky;top:0;z-index:9}
+header .wrap{display:flex;flex-direction:column;align-items:center;gap:4px}
+.brand{display:flex;align-items:center;justify-content:center;gap:10px;direction:rtl}
+.brand .bn,.brand .bt{font-weight:700;font-size:24px;letter-spacing:.2px;color:#fff;line-height:1.25}
+.brand img{height:64px;width:auto;flex:0 0 auto}
+@media (max-width:520px){
+ nav{white-space:normal;overflow:visible;text-align:center;line-height:1.9}
+ nav a{font-size:12.5px;margin:0 4px;display:inline-block}
+ .brand{gap:7px;flex-wrap:nowrap}
+ .brand .bn,.brand .bt{font-size:16px;white-space:nowrap}
+ .brand img{height:44px}
+}
+nav{max-width:100%;text-align:center;line-height:1.9;white-space:normal}
+nav a{color:#dfe6f7;text-decoration:none;font-size:14px;margin-inline-start:12px;display:inline-block}
+nav a:hover{color:#fff;text-decoration:underline}
+.hero{background:linear-gradient(180deg,#102A66,#1b3a86);color:#fff;padding:44px 0 38px}
+.hero h1{font-size:29px;line-height:1.45;margin-bottom:14px}
+.hero p{font-size:18px;color:#e7ecf9;margin-bottom:10px}
+.hero ol.alt{list-style:none;counter-reset:alt;margin:0 0 10px;padding:0}
+.hero ol.alt li{counter-increment:alt;position:relative;font-size:17px;line-height:1.75;color:#e7ecf9;padding:0 34px 0 0;margin-bottom:8px}
+.hero ol.alt li::before{content:counter(alt);position:absolute;right:0;top:1px;width:24px;height:24px;border-radius:50%;background:#c08a3e;color:#fff;font-weight:700;font-size:14px;line-height:24px;text-align:center}
+.oath{background:#fff7ee;border:1.5px solid var(--org);border-radius:12px;padding:14px 16px;color:#8a2b12;font-weight:700;margin:18px 0}
+.btn{display:inline-block;background:var(--org);color:#fff;text-decoration:none;padding:12px 22px;border-radius:10px;font-weight:700;margin:8px 8px 0 0}
+.btn.alt{background:transparent;border:1.5px solid #fff;color:#fff}
+main{padding:34px 0 10px}
+section{margin-bottom:38px}
+h2{font-size:23px;color:var(--navy);margin-bottom:14px;border-bottom:1.5px solid var(--line);padding-bottom:8px}
+h3{font-size:18px;color:var(--org);margin:18px 0 8px}
+p{margin-bottom:12px}
+ul,ol{margin:0 20px 14px 0}
+li{margin-bottom:7px}
+table{width:100%;border-collapse:collapse;margin:12px 0 16px;font-size:15px}
+th,td{border:1px solid var(--line);padding:9px 10px;text-align:right;vertical-align:top}
+th{background:var(--navy);color:#fff;font-weight:700}
+tr:nth-child(even) td{background:#faf8f4}
+.card{background:var(--sand);border-radius:12px;padding:16px 18px;margin-bottom:14px}
+.card h3{margin-top:0}
+.risk{border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:14px}
+.risk .tag{display:inline-block;font-size:13px;background:#eef2fb;color:var(--navy);border-radius:20px;padding:2px 10px;margin-inline-end:6px}
+.risk .who{font-size:15px;color:var(--ok);font-weight:700}
+.note{background:#eef2fb;border-right:4px solid var(--navy);padding:12px 14px;border-radius:8px;font-size:16px;margin:14px 0}
+.warn{background:#fdf1ec;border-right:4px solid var(--org);padding:12px 14px;border-radius:8px;font-size:16px;margin:14px 0}
+footer{background:#0d1f4a;color:#c9d4ec;padding:26px 0;font-size:15px;margin-top:30px}
+footer a{color:#fff}
+.k{font-weight:700;color:var(--navy)}
+.src{font-size:14px;color:var(--mut)}
+.specs{font-size:15px;color:var(--mut);margin-top:8px}
+</style></head><body>
+<header><div class="wrap"><div class="brand"><span class="bn">نوج نوفا</span><img src="logo.png" alt="نوج نوفا"><span class="bt">إسكان رقمي</span></div><nav><a href="index.html">الفكرة</a><a href="packages.html" style=color:#fff>الباقات</a><a href="risks.html">المخاطر</a><a href="exit.html">الخروج والاسترداد</a><a href="register.html">سجّل اهتمامك</a></nav></div></header>
+<div class="hero"><div class="wrap">
+<h1>اختار باقتك</h1>
+<p>الوحدة 100 متر مربع إجمالي، و80 متر مربع صافي، تسليم متشطب كامل بدون فرش.</p>
+<p>مقدم التعاقد 30,000 جنيه في كل الباقات، والقسط الشهري يزيد 5% كل سنة، وفي آخر كل خمس سنين دفعة.</p>
+<p>العميل يختار الباقة اللي على قد إمكانياته، وإحنا مش بنجبره على باقة واحدة.</p>
+</div></div>
+<main><div class="wrap">
+<section>
+<h2>مقارنة سريعة</h2><table><tr><th style="width:18%">الباقة</th><th style="width:22%">القسط الأول</th><th style="width:22%">القسط سنة 20</th><th style="width:38%">الدفعة في آخر كل 5 سنين</th></tr><tr><td><b>الباقة 1</b></td><td>1,539</td><td>3,888</td><td>89,888 (الأخيرة 89,889)</td></tr><tr><td><b>الباقة 2</b></td><td>2,040</td><td>5,154</td><td>40,217 (الأخيرة 40,218)</td></tr><tr><td><b>الباقة 3</b></td><td>2,290</td><td>5,784</td><td>15,431 (الأخيرة 15,432)</td></tr><tr><td><b>الباقة 4</b></td><td>2,089</td><td>5,278</td><td>35,297 (الأخيرة 35,298)</td></tr></table>
+<p class="src">القسط يزيد 5% كل سنة على قسط السنة السابقة، ويُقرَّب لأقرب جنيه. والإجمالي مليون جنيه في كل الباقات، على 20 سنة، بعقد استصناع وبدون فوائد.</p>
+<p>الروابط: <a href="#b1">الباقة 1</a> | <a href="#b2">الباقة 2</a> | <a href="#b3">الباقة 3</a> | <a href="#b4">الباقة 4</a></p>
+</section><section id="b1"><h2>الباقة 1: قسط يبدأ 1,539</h2><table><tr><th style="width:14%">السنة</th><th style="width:26%">القسط الشهري</th><th style="width:30%">المستحق في السنة</th><th style="width:30%">إجمالي اتدفع</th></tr><tr><td>1</td><td>1,539</td><td>18,468</td><td>48,468</td></tr><tr><td>2</td><td>1,616</td><td>19,392</td><td>67,860</td></tr><tr><td>3</td><td>1,697</td><td>20,364</td><td>88,224</td></tr><tr><td>4</td><td>1,782</td><td>21,384</td><td>109,608</td></tr><tr><td>5</td><td>1,871</td><td>22,452</td><td>221,948</td></tr><tr><td>6</td><td>1,965</td><td>23,580</td><td>245,528</td></tr><tr><td>7</td><td>2,063</td><td>24,756</td><td>270,284</td></tr><tr><td>8</td><td>2,166</td><td>25,992</td><td>296,276</td></tr><tr><td>9</td><td>2,274</td><td>27,288</td><td>323,564</td></tr><tr><td>10</td><td>2,388</td><td>28,656</td><td>442,108</td></tr><tr><td>11</td><td>2,507</td><td>30,084</td><td>472,192</td></tr><tr><td>12</td><td>2,632</td><td>31,584</td><td>503,776</td></tr><tr><td>13</td><td>2,764</td><td>33,168</td><td>536,944</td></tr><tr><td>14</td><td>2,902</td><td>34,824</td><td>571,768</td></tr><tr><td>15</td><td>3,047</td><td>36,564</td><td>698,220</td></tr><tr><td>16</td><td>3,199</td><td>38,388</td><td>736,608</td></tr><tr><td>17</td><td>3,359</td><td>40,308</td><td>776,916</td></tr><tr><td>18</td><td>3,527</td><td>42,324</td><td>819,240</td></tr><tr><td>19</td><td>3,703</td><td>44,436</td><td>863,676</td></tr><tr><td>20</td><td>3,888<span style="display:block;font-size:11px;color:#D4501E">آخر شهر 3,667</span></td><td>46,435</td><td>1,000,000</td></tr></table><p class="note">القسط في السنة الأولى 1,539، والسنة الخامسة 1,871، والسنة العاشرة 2,388، والسنة العشرين 3,888. والدفعة في آخر كل خمس سنين 89,888 (الأخيرة 89,889). الإجمالي مليون جنيه على 20 سنة.</p><p class="src">آخر قسط في الشهر 240 = 3,667 بدل 3,888، بفرق 221 جنيه، عشان الباقة تقفل على مليون بالظبط؛ الفرق كله من التقريب لأقرب جنيه.</p><p class="src">مطابقة: مقدم 30,000 + أقساط شهرية 610,447 + دفعات 359,553 = 1,000,000 جنيه، صفر فرق.</p></section><section id="b2"><h2>الباقة 2: قسط يبدأ 2,040</h2><table><tr><th style="width:14%">السنة</th><th style="width:26%">القسط الشهري</th><th style="width:30%">المستحق في السنة</th><th style="width:30%">إجمالي اتدفع</th></tr><tr><td>1</td><td>2,040</td><td>24,480</td><td>54,480</td></tr><tr><td>2</td><td>2,142</td><td>25,704</td><td>80,184</td></tr><tr><td>3</td><td>2,249</td><td>26,988</td><td>107,172</td></tr><tr><td>4</td><td>2,361</td><td>28,332</td><td>135,504</td></tr><tr><td>5</td><td>2,479</td><td>29,748</td><td>205,469</td></tr><tr><td>6</td><td>2,603</td><td>31,236</td><td>236,705</td></tr><tr><td>7</td><td>2,733</td><td>32,796</td><td>269,501</td></tr><tr><td>8</td><td>2,870</td><td>34,440</td><td>303,941</td></tr><tr><td>9</td><td>3,014</td><td>36,168</td><td>340,109</td></tr><tr><td>10</td><td>3,165</td><td>37,980</td><td>418,306</td></tr><tr><td>11</td><td>3,323</td><td>39,876</td><td>458,182</td></tr><tr><td>12</td><td>3,489</td><td>41,868</td><td>500,050</td></tr><tr><td>13</td><td>3,663</td><td>43,956</td><td>544,006</td></tr><tr><td>14</td><td>3,846</td><td>46,152</td><td>590,158</td></tr><tr><td>15</td><td>4,038</td><td>48,456</td><td>678,831</td></tr><tr><td>16</td><td>4,240</td><td>50,880</td><td>729,711</td></tr><tr><td>17</td><td>4,452</td><td>53,424</td><td>783,135</td></tr><tr><td>18</td><td>4,675</td><td>56,100</td><td>839,235</td></tr><tr><td>19</td><td>4,909</td><td>58,908</td><td>898,143</td></tr><tr><td>20</td><td>5,154<span style="display:block;font-size:11px;color:#D4501E">آخر شهر 4,945</span></td><td>61,639</td><td>1,000,000</td></tr></table><p class="note">القسط في السنة الأولى 2,040، والسنة الخامسة 2,479، والسنة العاشرة 3,165، والسنة العشرين 5,154. والدفعة في آخر كل خمس سنين 40,217 (الأخيرة 40,218). الإجمالي مليون جنيه على 20 سنة.</p><p class="src">آخر قسط في الشهر 240 = 4,945 بدل 5,154، بفرق 209 جنيه، عشان الباقة تقفل على مليون بالظبط؛ الفرق كله من التقريب لأقرب جنيه.</p><p class="src">مطابقة: مقدم 30,000 + أقساط شهرية 809,131 + دفعات 160,869 = 1,000,000 جنيه، صفر فرق.</p></section><section id="b3"><h2>الباقة 3: قسط يبدأ 2,290</h2><table><tr><th style="width:14%">السنة</th><th style="width:26%">القسط الشهري</th><th style="width:30%">المستحق في السنة</th><th style="width:30%">إجمالي اتدفع</th></tr><tr><td>1</td><td>2,290</td><td>27,480</td><td>57,480</td></tr><tr><td>2</td><td>2,404</td><td>28,848</td><td>86,328</td></tr><tr><td>3</td><td>2,524</td><td>30,288</td><td>116,616</td></tr><tr><td>4</td><td>2,650</td><td>31,800</td><td>148,416</td></tr><tr><td>5</td><td>2,782</td><td>33,384</td><td>197,231</td></tr><tr><td>6</td><td>2,921</td><td>35,052</td><td>232,283</td></tr><tr><td>7</td><td>3,067</td><td>36,804</td><td>269,087</td></tr><tr><td>8</td><td>3,220</td><td>38,640</td><td>307,727</td></tr><tr><td>9</td><td>3,381</td><td>40,572</td><td>348,299</td></tr><tr><td>10</td><td>3,550</td><td>42,600</td><td>406,330</td></tr><tr><td>11</td><td>3,728</td><td>44,736</td><td>451,066</td></tr><tr><td>12</td><td>3,914</td><td>46,968</td><td>498,034</td></tr><tr><td>13</td><td>4,110</td><td>49,320</td><td>547,354</td></tr><tr><td>14</td><td>4,316</td><td>51,792</td><td>599,146</td></tr><tr><td>15</td><td>4,532</td><td>54,384</td><td>668,961</td></tr><tr><td>16</td><td>4,759</td><td>57,108</td><td>726,069</td></tr><tr><td>17</td><td>4,997</td><td>59,964</td><td>786,033</td></tr><tr><td>18</td><td>5,247</td><td>62,964</td><td>848,997</td></tr><tr><td>19</td><td>5,509</td><td>66,108</td><td>915,105</td></tr><tr><td>20</td><td>5,784<span style="display:block;font-size:11px;color:#D4501E">آخر شهر 5,839</span></td><td>69,463</td><td>1,000,000</td></tr></table><p class="note">القسط في السنة الأولى 2,290، والسنة الخامسة 2,782، والسنة العاشرة 3,550، والسنة العشرين 5,784. والدفعة في آخر كل خمس سنين 15,431 (الأخيرة 15,432). الإجمالي مليون جنيه على 20 سنة.</p><p class="src">آخر قسط في الشهر 240 = 5,839 بدل 5,784، بفرق 55 جنيه، عشان الباقة تقفل على مليون بالظبط؛ الفرق كله من التقريب لأقرب جنيه.</p><p class="src">مطابقة: مقدم 30,000 + أقساط شهرية 908,275 + دفعات 61,725 = 1,000,000 جنيه، صفر فرق.</p></section><section id="b4"><h2>الباقة 4: قسط يبدأ 2,089</h2><table><tr><th style="width:14%">السنة</th><th style="width:26%">القسط الشهري</th><th style="width:30%">المستحق في السنة</th><th style="width:30%">إجمالي اتدفع</th></tr><tr><td>1</td><td>2,089</td><td>25,068</td><td>55,068</td></tr><tr><td>2</td><td>2,193</td><td>26,316</td><td>81,384</td></tr><tr><td>3</td><td>2,303</td><td>27,636</td><td>109,020</td></tr><tr><td>4</td><td>2,418</td><td>29,016</td><td>138,036</td></tr><tr><td>5</td><td>2,539</td><td>30,468</td><td>203,801</td></tr><tr><td>6</td><td>2,666</td><td>31,992</td><td>235,793</td></tr><tr><td>7</td><td>2,799</td><td>33,588</td><td>269,381</td></tr><tr><td>8</td><td>2,939</td><td>35,268</td><td>304,649</td></tr><tr><td>9</td><td>3,086</td><td>37,032</td><td>341,681</td></tr><tr><td>10</td><td>3,240</td><td>38,880</td><td>415,858</td></tr><tr><td>11</td><td>3,402</td><td>40,824</td><td>456,682</td></tr><tr><td>12</td><td>3,572</td><td>42,864</td><td>499,546</td></tr><tr><td>13</td><td>3,751</td><td>45,012</td><td>544,558</td></tr><tr><td>14</td><td>3,939</td><td>47,268</td><td>591,826</td></tr><tr><td>15</td><td>4,136</td><td>49,632</td><td>676,755</td></tr><tr><td>16</td><td>4,343</td><td>52,116</td><td>728,871</td></tr><tr><td>17</td><td>4,560</td><td>54,720</td><td>783,591</td></tr><tr><td>18</td><td>4,788</td><td>57,456</td><td>841,047</td></tr><tr><td>19</td><td>5,027</td><td>60,324</td><td>901,371</td></tr><tr><td>20</td><td>5,278<span style="display:block;font-size:11px;color:#D4501E">آخر شهر 5,273</span></td><td>63,331</td><td>1,000,000</td></tr></table><p class="note">القسط في السنة الأولى 2,089، والسنة الخامسة 2,539، والسنة العاشرة 3,240، والسنة العشرين 5,278. والدفعة في آخر كل خمس سنين 35,297 (الأخيرة 35,298). الإجمالي مليون جنيه على 20 سنة.</p><p class="src">آخر قسط في الشهر 240 = 5,273 بدل 5,278، بفرق 5 جنيه، عشان الباقة تقفل على مليون بالظبط؛ الفرق كله من التقريب لأقرب جنيه.</p><p class="src">مطابقة: مقدم 30,000 + أقساط شهرية 828,811 + دفعات 141,189 = 1,000,000 جنيه، صفر فرق.</p></section></div></main>
+
+<footer><div class="wrap">
+<p><b>نوج نوفا، إسكان رقمي</b>. صفحة عن فكرة قيد الدراسة، وليست إعلان بيع.</p>
+<p>لا تُعرض وحدات للبيع، ولا يُحصَّل أي مبلغ من أحد، ولا حجز، قبل استكمال الأرض والتمويل وترخيص البناء ومراجعة المحامي والمراجع الشرعي.</p>
+<p>ومراجعة المحامي لم تكتمل.</p>
+<p>جميع الحقوق محفوظة لشركة نوج نوفا.</p>
+<p>البريد: nognova.project@gmail.com</p>
+</div></footer>
+</body></html>

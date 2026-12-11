@@ -1,0 +1,165 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>الخروج والاسترداد - نوج نوفا</title>
+<style>
+:root{--ink:#14181f;--navy:#102A66;--org:#D4501E;--sand:#f7f4ee;--line:#dcd5c7;--mut:#5c5648;--ok:#1f6f4a}
+*{margin:0;padding:0;box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Kufi Arabic","Cairo",Tahoma,Arial,sans-serif;
+color:var(--ink);background:#fff;line-height:1.75;font-size:17px;position:relative}
+body::before{content:'';position:fixed;inset:0;background:url(logo.png) center 45%/min(78vw,520px) no-repeat;opacity:.10;pointer-events:none;z-index:0}
+main,header,footer,.hero{position:relative;z-index:1}
+.brand img{height:64px;width:auto;vertical-align:middle;margin:0}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+section#calc{padding:0 20px}
+section#calc table{table-layout:fixed;font-size:14px}
+section#calc table th,section#calc table td{padding:7px 5px;word-break:break-word}
+header{background:var(--navy);color:#fff;padding:8px 0 6px;position:sticky;top:0;z-index:9}
+header .wrap{display:flex;flex-direction:column;align-items:center;gap:4px}
+.brand{display:flex;align-items:center;justify-content:center;gap:10px;direction:rtl}
+.brand .bn,.brand .bt{font-weight:700;font-size:24px;letter-spacing:.2px;color:#fff;line-height:1.25}
+.brand img{height:64px;width:auto;flex:0 0 auto}
+@media (max-width:520px){
+ nav{white-space:normal;overflow:visible;text-align:center;line-height:1.9}
+ nav a{font-size:12.5px;margin:0 4px;display:inline-block}
+ .brand{gap:7px;flex-wrap:nowrap}
+ .brand .bn,.brand .bt{font-size:16px;white-space:nowrap}
+ .brand img{height:44px}
+}
+nav{max-width:100%;text-align:center;line-height:1.9;white-space:normal}
+nav a{color:#dfe6f7;text-decoration:none;font-size:14px;margin-inline-start:12px;display:inline-block}
+nav a:hover{color:#fff;text-decoration:underline}
+.hero{background:linear-gradient(180deg,#102A66,#1b3a86);color:#fff;padding:44px 0 38px}
+.hero h1{font-size:29px;line-height:1.45;margin-bottom:14px}
+.hero p{font-size:18px;color:#e7ecf9;margin-bottom:10px}
+.hero ol.alt{list-style:none;counter-reset:alt;margin:0 0 10px;padding:0}
+.hero ol.alt li{counter-increment:alt;position:relative;font-size:17px;line-height:1.75;color:#e7ecf9;padding:0 34px 0 0;margin-bottom:8px}
+.hero ol.alt li::before{content:counter(alt);position:absolute;right:0;top:1px;width:24px;height:24px;border-radius:50%;background:#c08a3e;color:#fff;font-weight:700;font-size:14px;line-height:24px;text-align:center}
+.oath{background:#fff7ee;border:1.5px solid var(--org);border-radius:12px;padding:14px 16px;color:#8a2b12;font-weight:700;margin:18px 0}
+.btn{display:inline-block;background:var(--org);color:#fff;text-decoration:none;padding:12px 22px;border-radius:10px;font-weight:700;margin:8px 8px 0 0}
+.btn.alt{background:transparent;border:1.5px solid #fff;color:#fff}
+main{padding:34px 0 10px}
+section{margin-bottom:38px}
+h2{font-size:23px;color:var(--navy);margin-bottom:14px;border-bottom:1.5px solid var(--line);padding-bottom:8px}
+h3{font-size:18px;color:var(--org);margin:18px 0 8px}
+p{margin-bottom:12px}
+ul,ol{margin:0 20px 14px 0}
+li{margin-bottom:7px}
+table{width:100%;border-collapse:collapse;margin:12px 0 16px;font-size:15px}
+th,td{border:1px solid var(--line);padding:9px 10px;text-align:right;vertical-align:top}
+th{background:var(--navy);color:#fff;font-weight:700}
+tr:nth-child(even) td{background:#faf8f4}
+.card{background:var(--sand);border-radius:12px;padding:16px 18px;margin-bottom:14px}
+.card h3{margin-top:0}
+.risk{border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:14px}
+.risk .tag{display:inline-block;font-size:13px;background:#eef2fb;color:var(--navy);border-radius:20px;padding:2px 10px;margin-inline-end:6px}
+.risk .who{font-size:15px;color:var(--ok);font-weight:700}
+.note{background:#eef2fb;border-right:4px solid var(--navy);padding:12px 14px;border-radius:8px;font-size:16px;margin:14px 0}
+.warn{background:#fdf1ec;border-right:4px solid var(--org);padding:12px 14px;border-radius:8px;font-size:16px;margin:14px 0}
+footer{background:#0d1f4a;color:#c9d4ec;padding:26px 0;font-size:15px;margin-top:30px}
+footer a{color:#fff}
+.k{font-weight:700;color:var(--navy)}
+.src{font-size:14px;color:var(--mut)}
+.specs{font-size:15px;color:var(--mut);margin-top:8px}
+</style></head><body>
+<header><div class="wrap"><div class="brand"><span class="bn">نوج نوفا</span><img src="logo.png" alt="نوج نوفا"><span class="bt">إسكان رقمي</span></div><nav><a href="index.html">الفكرة</a><a href="packages.html">الباقات</a><a href="risks.html">المخاطر</a><a href="exit.html" style=color:#fff>الخروج والاسترداد</a><a href="register.html">سجّل اهتمامك</a></nav></div></header>
+
+<div class="hero"><div class="wrap">
+<h1>الخروج، والاسترداد، والتأخير: الشروط كاملة</h1>
+<p>اللي بيحصل لو حبيت تخرج، ولو اتأخرنا، ولو مادة غليت أو اختفت. من غير عموميات.</p>
+</div></div>
+<main><div class="wrap">
+
+<section>
+<section>
+<h2>الشروط الأساسية</h2>
+<div class="note">
+<p><b>1. كل التعامل على الشريعة الإسلامية:</b> مفيش غرامة تأخير، ومفيش شرط جزائي، ومفيش أي مقابل على التأخير.</p>
+<p><b>2. فترة سماح 3 شهور لكل قسط:</b> لو اتأخرت عن قسط، ليك 3 شهور قبل ما يتحسب تأخير. والسماح للعذر، مش للامتناع عن السداد.</p>
+<p><b>3. السعر ثابت ومعلن:</b> مليون جنيه ثابت ومعلن. ولو حصل ارتفاع في أسعار المواد، بنحدد الفرق ونشوف نغطيه إزاي من موارد المشروع. مفيش زيادة بتتحسب على المشتري من غير اتفاق مكتوب معاه. ولو حصلت ظروف قاهرة (اضطراب سياسي أو اقتصادي أو مناخي أو جيوسياسي)، بيتفق الطرفان على فترة تعديل للجدول من 6 لـ24 شهرًا.</p>
+<p><b>4. الأساس الشرعي:</b> عقد استصناع. والزيادة على الثمن مقابل الأجل ربا، فمفيش فوائد ولا زيادة على التأخير. والصيغة تُراجع شرعيًا قبل التوقيع.</p>
+<p><b>5. أجر تنظيم وتطوير المشروع:</b> 1.5% من ثمن الوحدة = 15,000 جنيه، بيتدفع مقدمًا مع الحجز. وهو بند منفصل عن الثمن، ومش جزء منه، ومش بيتخصم منه، ومكتوب كبند صريح في العقد.</p>
+</div>
+<p class="src">الشروط دي لسه تحت مراجعة المحامي، ومش نهائية قانونيًا.</p>
+</section>
+
+<section>
+<h2>الفلوس بتمشي إزاي</h2>
+<div class="card">
+<p>الفلوس بتتحول لحساب المشروع في بنك مرخص. مفيش كاش في إيد حد. والصرف بإذن البنك وبمستندات. والمشروع بيتعرض على الجهات الرقابية قبل أي تحصيل.</p>
+</div>
+</section>
+
+
+<section>
+<h2>سلّم الاستحقاق: إمتى بتستلم</h2>
+<p>الأولوية في الاستلام لمن دفع أكثر فوق الأقساط المتفق عليها، والترتيب معلن ومكتوب في العقد.</p>
+<p>وجدول الأقساط سنة بسنة منشور في الصفحة الأولى تحت «احسب بنفسك».</p>
+</section>
+
+<section>
+<h2>لو حبيت تلغي</h2>
+<div class="card">
+<h3>الاسترداد على دفعتين، وبلا خصم</h3>
+<p><b>60% خلال 90 يومًا</b> من الإلغاء، و<b>40% خلال 6 أشهر</b>. مفيش خصم إداري ولا «مصاريف»، ومفيش مصادرة.</p>
+</div>
+<div class="card">
+<h3>لو إحنا اللي اتأخرنا</h3>
+<p>مهلة سماح من 6 إلى 12 شهرًا بإخطار كتابي بالسبب والموعد الجديد. ولو عدّت 12 شهرًا بلا عذر مقبول، ليك فسخ واسترداد كل اللي دفعته بلا خصم.</p>
+<p>والتأخير بيتحسب من نهاية مدة الصنع، مش من نهاية السداد.</p>
+</div>
+</section>
+
+<section>
+<h2>لو مادة غليت أو اختفت</h2>
+<p>الثمن ثابت، والحماية إن فيه احتياطي داخل الثمن، وإننا بنشتري مواد كل مرحلة قبل ما تبدأ. ولو مادة من ملحق الخامات بقت غير متاحة أو تعدّت احتياطيها:</p>
+<ul>
+<li><b>بديل مكافئ أو أفضل</b>، بنفس المواصفة أو أعلى وبنفس الثمن، <b>بموافقتك الكتابية قبل الشراء</b>.</li>
+<li><b>ولا نزول لبديل أدنى</b> من الماركة المكتوبة، في أي حال.</li>
+<li>ولو مفيش بديل مكافئ، <b>خيارك أنت</b>: بديل أو إلغاء كامل واسترداد.</li>
+<li>الثمن ما بيزيدش بسبب الاستبدال، والعقد ما بيتفسخ من جانب الشركة.</li>
+</ul>
+<p>وكل ماركة في ملحق الخامات مكتوبة باسمها. والمستوى المعتمد هو «الموصى به»، وممنوع النزول لأرخص اختيار.</p>
+</section>
+
+<section>
+<h2>اللي الشركة مش بتعمله</h2>
+<ul>
+<li><b>مش بتشتري الوحدة منك.</b> مفيش تعهد بإعادة الشراء.</li>
+<li><b>مفيش عائد إيجار</b> ولا وعد بزيادة سعر عند البيع.</li>
+<li><b>مفيش أولوية استرداد</b> قبل ما تدفع البديل. الخروج ببديل بتتفق معاه، والشركة بتنقل الاسم.</li>
+<li><b>مفيش تسليم مفروش</b> ولا تكييفات داخل المليون. التكييف تأسيس فقط، والمراوح هدية.</li>
+</ul>
+</section>
+
+<section>
+<h2>مفيش رسوم مخفية</h2>
+<table>
+<tr><th>البند</th><th>الرقم</th></tr>
+<tr><td>فوائد أو زيادة على التأخير</td><td>صفر</td></tr>
+<tr><td>رسوم إدارية أو خدمية أو ملف أو توثيق أو استعلام</td><td>صفر</td></tr>
+<tr><td>الحجز (يُخصم من الثمن، ولا يُصادر)</td><td>30,000</td></tr>
+<tr><td>أجر تنظيم وتطوير المشروع (بند منفصل عن الثمن، ولا يُخصم منه)</td><td>15,000 جنيه، يعني 1.5% من الثمن، يُدفع مقدمًا مع الحجز</td></tr>
+<tr><td>أي مبلغ قبل الترخيص</td><td>صفر، ولو حصل بيرجع كامل في 7 أيام</td></tr>
+</table>
+<p class="src">التسجيل والشهر العقاري ووديعة الصيانة على المشتري، ومكتوبة في العقد. والفرش الكامل باقة اختيارية بعقد منفصل، ومش داخل المليون.</p>
+</section>
+
+<section>
+<h2>الضامن</h2>
+<p>الضامن شرط أهلية: يغطي المتبقي كله، ودخله يغطي القسط في حدود 25%، والشخص الواحد يضمن وحدتين كحد أقصى. والوحدة تبقى باسمك أو باسم ورثتك. ومفيش تأمين ولا تكافل في الهيكل، والضامن هو اللي بيتحمّل المخاطر المالية.</p>
+</section>
+
+<div class="warn">دي ملخصات للفهم، والنص الملزم هو العقد وملحق المواصفات. والعقد لسه محتاج مراجعة محامٍ ومراجع شرعي، ومحدش اعتمده لحد الآن.</div>
+
+</div></main>
+
+
+<footer><div class="wrap">
+<p><b>نوج نوفا، إسكان رقمي</b>. صفحة عن فكرة قيد الدراسة، وليست إعلان بيع.</p>
+<p>لا تُعرض وحدات للبيع، ولا يُحصَّل أي مبلغ من أحد، ولا حجز، قبل استكمال الأرض والتمويل وترخيص البناء ومراجعة المحامي والمراجع الشرعي.</p>
+<p>ومراجعة المحامي لم تكتمل.</p>
+<p>جميع الحقوق محفوظة لشركة نوج نوفا.</p>
+<p>البريد: nognova.project@gmail.com</p>
+</div></footer>
+</body></html>

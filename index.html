@@ -1,0 +1,240 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>الفكرة - نوج نوفا</title>
+<style>
+:root{--ink:#14181f;--navy:#102A66;--org:#D4501E;--sand:#f7f4ee;--line:#dcd5c7;--mut:#5c5648;--ok:#1f6f4a}
+*{margin:0;padding:0;box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Kufi Arabic","Cairo",Tahoma,Arial,sans-serif;
+color:var(--ink);background:#fff;line-height:1.75;font-size:17px;position:relative}
+body::before{content:'';position:fixed;inset:0;background:url(logo.png) center 45%/min(78vw,520px) no-repeat;opacity:.10;pointer-events:none;z-index:0}
+main,header,footer,.hero{position:relative;z-index:1}
+.brand img{height:64px;width:auto;vertical-align:middle;margin:0}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+section#calc{padding:0 20px}
+section#calc table{table-layout:fixed;font-size:14px}
+section#calc table th,section#calc table td{padding:7px 5px;word-break:break-word}
+header{background:var(--navy);color:#fff;padding:8px 0 6px;position:sticky;top:0;z-index:9}
+header .wrap{display:flex;flex-direction:column;align-items:center;gap:4px}
+.brand{display:flex;align-items:center;justify-content:center;gap:10px;direction:rtl}
+.brand .bn,.brand .bt{font-weight:700;font-size:24px;letter-spacing:.2px;color:#fff;line-height:1.25}
+.brand img{height:64px;width:auto;flex:0 0 auto}
+@media (max-width:520px){
+ nav{white-space:normal;overflow:visible;text-align:center;line-height:1.9}
+ nav a{font-size:12.5px;margin:0 4px;display:inline-block}
+ .brand{gap:7px;flex-wrap:nowrap}
+ .brand .bn,.brand .bt{font-size:16px;white-space:nowrap}
+ .brand img{height:44px}
+}
+nav{max-width:100%;text-align:center;line-height:1.9;white-space:normal}
+nav a{color:#dfe6f7;text-decoration:none;font-size:14px;margin-inline-start:12px;display:inline-block}
+nav a:hover{color:#fff;text-decoration:underline}
+.hero{background:linear-gradient(180deg,#102A66,#1b3a86);color:#fff;padding:44px 0 38px}
+.hero h1{font-size:29px;line-height:1.45;margin-bottom:14px}
+.hero p{font-size:18px;color:#e7ecf9;margin-bottom:10px}
+.hero ol.alt{list-style:none;counter-reset:alt;margin:0 0 10px;padding:0}
+.hero ol.alt li{counter-increment:alt;position:relative;font-size:17px;line-height:1.75;color:#e7ecf9;padding:0 34px 0 0;margin-bottom:8px}
+.hero ol.alt li::before{content:counter(alt);position:absolute;right:0;top:1px;width:24px;height:24px;border-radius:50%;background:#c08a3e;color:#fff;font-weight:700;font-size:14px;line-height:24px;text-align:center}
+.oath{background:#fff7ee;border:1.5px solid var(--org);border-radius:12px;padding:14px 16px;color:#8a2b12;font-weight:700;margin:18px 0}
+.btn{display:inline-block;background:var(--org);color:#fff;text-decoration:none;padding:12px 22px;border-radius:10px;font-weight:700;margin:8px 8px 0 0}
+.btn.alt{background:transparent;border:1.5px solid #fff;color:#fff}
+main{padding:34px 0 10px}
+section{margin-bottom:38px}
+h2{font-size:23px;color:var(--navy);margin-bottom:14px;border-bottom:1.5px solid var(--line);padding-bottom:8px}
+h3{font-size:18px;color:var(--org);margin:18px 0 8px}
+p{margin-bottom:12px}
+ul,ol{margin:0 20px 14px 0}
+li{margin-bottom:7px}
+table{width:100%;border-collapse:collapse;margin:12px 0 16px;font-size:15px}
+th,td{border:1px solid var(--line);padding:9px 10px;text-align:right;vertical-align:top}
+th{background:var(--navy);color:#fff;font-weight:700}
+tr:nth-child(even) td{background:#faf8f4}
+.card{background:var(--sand);border-radius:12px;padding:16px 18px;margin-bottom:14px}
+.card h3{margin-top:0}
+.risk{border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:14px}
+.risk .tag{display:inline-block;font-size:13px;background:#eef2fb;color:var(--navy);border-radius:20px;padding:2px 10px;margin-inline-end:6px}
+.risk .who{font-size:15px;color:var(--ok);font-weight:700}
+.note{background:#eef2fb;border-right:4px solid var(--navy);padding:12px 14px;border-radius:8px;font-size:16px;margin:14px 0}
+.warn{background:#fdf1ec;border-right:4px solid var(--org);padding:12px 14px;border-radius:8px;font-size:16px;margin:14px 0}
+footer{background:#0d1f4a;color:#c9d4ec;padding:26px 0;font-size:15px;margin-top:30px}
+footer a{color:#fff}
+.k{font-weight:700;color:var(--navy)}
+.src{font-size:14px;color:var(--mut)}
+.specs{font-size:15px;color:var(--mut);margin-top:8px}
+</style></head><body>
+<header><div class="wrap"><div class="brand"><span class="bn">نوج نوفا</span><img src="logo.png" alt="نوج نوفا"><span class="bt">إسكان رقمي</span></div><nav><a href="index.html" style=color:#fff>الفكرة</a><a href="packages.html">الباقات</a><a href="risks.html">المخاطر</a><a href="exit.html">الخروج والاسترداد</a><a href="register.html">سجّل اهتمامك</a></nav></div></header>
+
+<div class="hero"><div class="wrap">
+<h1>وحدة بمليون جنيه، قسط بدون فوائد، وخطة السداد مفتوحة قبل أي تسجيل</h1>
+<p style="font-size:21px;font-weight:700;color:#fff;margin:20px 0 12px">عارف إحساس إنك بتدوّر على شقة ومش لاقي؟</p>
+<p>تشوف إعلان، تتصل، تلاقي السعر زاد من الشهر اللي فات.</p>
+<p>تروح البنك، يقولك فوائد وتأمين ومقدم كبير وقسط 20 سنة.</p>
+<p>وفي الآخر تحسب، تلاقي نفسك بتدفع تمن شقتين عشان تسكن في واحدة.</p>
+<p style="font-size:19px;font-weight:700;color:#fff;margin:22px 0 8px">إحنا عملنا حاجة تانية خالص.</p>
+<p>اسمها عقد استصناع: إحنا اللي بنبني، وإنت اللي بتدفع. من غير بنك في النص، ومن غير فوائد.</p>
+<div style="background:rgba(255,255,255,.08);border-radius:12px;padding:14px 16px;margin:16px 0 12px">
+<p style="margin-bottom:8px"><strong style="color:#f2c777">الوحدة:</strong> 100 متر، متشطبة كاملة، تسكن على طول.</p>
+<p style="margin-bottom:8px"><strong style="color:#f2c777">السعر:</strong> مليون جنيه ثابت.</p>
+<p style="margin-bottom:0"><strong style="color:#f2c777">القسط:</strong> يبدأ من 1,539 جنيه في الشهر، على 20 سنة، وأربع باقات تختار منها.</p>
+</div>
+<p>ومفيش فوائد، ومفيش غرامة تأخير، ومفيش شرط جزائي.</p>
+<p>إنت مش بتشتري وعد. إنت بتدفع على حاجة بتتبني، وبعقد مكتوب على الشريعة.</p>
+<p style="font-size:19px;font-weight:700;color:#fff;margin:20px 0 14px">خد الأرقام كلها، من غير ما تسجل حاجة.</p>
+<div class="oath">التسجيل في هذه الصفحة ليس حجزًا، ولا يُحصَّل أي مبلغ قبل ترخيص البناء.</div>
+<a class="btn" href="register.html">سجّل اهتمامك</a><a class="btn alt" href="risks.html">اقرأ المخاطر الأول</a>
+</div></div>
+<main><div class="wrap">
+
+<section>
+<h2>سعرنا مقابل السوق</h2>
+<div class="card">
+<p style="font-size:19px">وحدة 100 متر متشطبة كاملة عندنا بمليون جنيه. ونفس الوحدة في مشروع أو كمبوند مجاور توصل 2.5 لـ2.8 مليون جنيه.</p>
+<p>وغير السعر: عندهم فوائد، وغرامة تأخير، و2.5% إعادة بيع. عندنا مفيش ولا واحد من دول.</p>
+<p>إحنا مش بنكبّرك على قسط أكبر، إنما بنماشي مع مصاريفك كأنها مصاريف يومية.</p>
+<p class="src">المصادر: الوطن، 3 سبتمبر 2026؛ مؤشر عقارماب، 12 أكتوبر 2026؛ دستور، 26 سبتمبر 2026.</p>
+</div>
+</section>
+
+<section>
+<h2>راحة البال</h2>
+<div class="card">
+<p style="font-size:19px">بنقدملك راحة البال: من أول ما تفكر في الشقة لحد ما تستلم، إحنا شايلين الهم عنك. وبأقل تكلفة. ومطمّن على قسطك لحد آخر قسط. وأي ظرف يحصل، بنتكلم فيه قبل ما يتحول لمشكلة.</p>
+</div>
+</section>
+
+<section>
+<h2>الفكرة في ثلاث سطور</h2>
+<p><span class="k">إيه هي:</span> وحدة 100 متر مربع إجمالي، بصافي 80 مترًا مربعًا كحد أقصى، متشطبة، بتسليم كامل، في موقع واحد كبير في 6 أكتوبر الجديدة، والتسليم في خمس سنين من بدء التنفيذ.</p>
+<p><span class="k">السعر:</span> مليون جنيه ثابت ومعلن. ولو حصل ارتفاع في أسعار المواد، بنحدد الفرق ونشوف نغطيه إزاي من موارد المشروع. مفيش زيادة بتتحسب على المشتري من غير اتفاق مكتوب معاه. ومفيش فوائد على التأخير.</p>
+<p><span class="k">إزاي:</span> أربع باقات، أقل قسط يبدأ 1,539 جنيه في الشهر ويزيد 5% كل سنة، مع دفعة في آخر كل خمس سنين. المجموع مع المقدم مليون بالظبط.</p>
+</section>
+
+<section>
+<h2>الوحدة</h2>
+<p><span class="k">المساحة:</span> 100 متر مربع إجمالي، والصافي 80 مترًا مربعًا كحد أقصى.</p>
+<p><span class="k">التشطيب:</span> متشطبة كاملة، تسكن على طول، مفيش حاجة ناقصة. بدون فرش.</p>
+<p>تدخل شقتك متشطبة كاملة، سيراميك وأبواب ومطبخ وحمام جاهزين. بتحط فرشك وتتسكن. مفيش حاجة ناقصة تكمّلها على حسابك.</p>
+<ul class="specs">
+<li>محارة ودهانات كاملة</li>
+<li>سيراميك للأرضيات والحوائط</li>
+<li>أبواب خشب للغرف وباب شقة</li>
+<li>حمام كامل بأدوات صحية</li>
+<li>كهرباء وسباكة كاملة</li>
+<li>نوافذ ألومنيوم</li>
+<li>بلا فرش (الوحدة متشطبة مش مفروشة)</li>
+</ul>
+<p><span class="k">التسليم:</span> بتستلم في الميعاد اللي بتدفع عليه، وبالترتيب المعلن حسب المدفوع.</p>
+<p class="src">المواصفات التفصيلية والماركات تُعلن قبل التعاقد، وتُثبَّت في العقد.</p>
+</section>
+
+<section>
+<h2>قبل أي كلام حلو، الأرقام اللي لازم تعرفها</h2>
+<div class="card">
+<h3>1. السعر أقل من التكلفة، وده مكتوب مش مخفي</h3>
+<p>تكلفة الوحدة الحقيقية أعلى من المليون، والفرق بيتغطى من دعم الأرض ودعم الموردين. أرقام التكلفة والفجوة مكانها في الدراسة الداخلية، مش صفحة البيع.</p>
+<p>يعني إيه بالنسبالك؟ إن الفكرة دي ما تقدرش تقف على رجلها بلا دعم أرض أو دعم موردين. إحنا بنقولها من الأول، لأن اللي هيشتري لازم يعرف إن المشروع لسه بيدور على داعم.</p>
+</div>
+<div class="card">
+<h3>2. مقدم الحجز 30 ألف، والحاجز الحقيقي هو القسط</h3>
+<p>مقدم الحجز وقت التعاقد 30,000 جنيه، بيتخصم من الثمن.</p>
+<p>وأجر تنظيم وتطوير المشروع بند منفصل: 1.5% من ثمن الوحدة = 15,000 جنيه، بيتدفع مقدمًا مع الحجز، ومش داخل الثمن ومش بيتخصم منه، ومكتوب كبند صريح في العقد.</p>
+<p>مفيش مقدم كبير مطلوب للدخول.</p>
+
+<p>القسط الشهري لوحده ما بيوصلكش لدرجة استلام أبكر. واللي بيدفع زيادة فوق الأقساط بتزيد أولويته، والترتيب معلن ومكتوب في العقد.</p>
+<p>والحاجز الحقيقي على الشاب هو القسط: أرخص باقة تبدأ بـ1,539 جنيه، وده حوالي 23% من متوسط دخل الأسرة الشهري (6,790 جنيه)، وأعلى باقة تبدأ بـ2,290 جنيه، وده حوالي 34%. فالفكرة مستهدفة شريحة فوق المتوسط، ومش لكل حد، وده مكتوب عشان ما نضحكش على حد.</p>
+</div>
+<div class="card">
+<h3>3. لسه فيه حاجات مفتوحة، ومكتوبة باسمها</h3>
+<p>الأرض والتمويل والترخيص والمراجعة القانونية والشرعية. وكلها متابعة في صفحة المخاطر، من غير تجميل. والمحفظة الرقمية (قرض من المشتري للشركة عبر بنك) محتاجة رأي محامٍ في ترخيصها قبل ما تتعرض على أي حد.</p>
+</div>
+</section>
+
+<section>
+<h2>قارن</h2>
+<p>في عقود كتير في السوق فيها البنود دي. وده اللي عندنا، بنفس الصيغة اللي مكتوبة في صفحات الموقع.</p>
+<table>
+<thead><tr><th>في السوق عادةً</th><th>عندنا</th></tr></thead>
+<tbody>
+<tr><td>أقساط ودفعات كبيرة في الأول</td><td>مقدم 30,000 جنيه، وقسط يبدأ من 1,539 جنيه.</td></tr>
+<tr><td>فوائد بنكية على السنين</td><td>بدون فوائد، عقد استصناع على الشريعة.</td></tr>
+<tr><td>غرامة تأخير على القسط</td><td>مفيش غرامة، وسماح 3 شهور للعذر.</td></tr>
+<tr><td>شرط جزائي لو خرجت</td><td>استرداد 60% خلال 90 يوم و40% خلال 6 شهور، بلا خصم.</td></tr>
+<tr><td>رسوم إعادة بيع لو نقلت الملكية</td><td>التنازل لبديل بتوقيع الأطراف الثلاثة، والثمن بينك وبين البديل.</td></tr>
+</tbody>
+</table>
+<p class="src">التفاصيل النهائية في العقد، والعقد لسه تحت مراجعة المحامي والمراجع الشرعي قبل أي توقيع.</p>
+</section>
+
+<section>
+<h2>الفلوس بتمشي إزاي</h2>
+<div class="card">
+<p>الفلوس بتتحول لحساب المشروع في بنك مرخص. مفيش كاش في إيد حد. والصرف بإذن البنك وبمستندات. والمشروع بيتعرض على الجهات الرقابية قبل أي تحصيل.</p>
+</div>
+</section>
+
+<section>
+<h2>اقرأ الصفحات الثلاثة دول قبل ما تسجل</h2>
+<ul>
+<li><a href="risks.html">المخاطر مكشوفة</a>: 12 خطر، ومين بيتحمّل كل واحد فيهم، وإيه اللي بنعمله.</li>
+<li><a href="exit.html">الخروج والاسترداد</a>: لو حبيت تخرج، ولو اتأخرنا، ولو مادة غليت.</li>
+</ul>
+<div class="warn">التسجيل مش حجز، ومفيش مبلغ بيتحصّل قبل ترخيص البناء. ولو حصل ودفعت حاجة قبل الترخيص، بتترد كاملة في سبعة أيام.</div>
+</section>
+
+</div></main>
+
+<section id="calc">
+<h2>احسب بنفسك</h2>
+<p>السقف عندنا 25% من الدخل الشهري، وأقل قسط في السنة الأولى 1,539 جنيه. اكتب دخلك وشوف النتيجة، من غير ما تسجل.</p>
+<div class="card">
+<label for="inc" style="display:block;font-weight:700;margin-bottom:8px">دخلك الشهري بالجنيه</label>
+<input id="inc" type="number" inputmode="numeric" min="0" step="500" placeholder="مثال: 10000"
+ style="width:100%;max-width:280px;padding:12px 14px;border:1.5px solid #dcd5c7;border-radius:10px;font-size:18px;font-family:inherit">
+<button class="btn" type="button" id="calcBtn" style="border:0;cursor:pointer;font-family:inherit;font-size:17px">احسب</button>
+<div id="calcOut" class="note" aria-live="polite" style="margin-top:14px">اكتب دخلك الأول.</div>
+</div>
+<div style="margin-top:26px">
+<h2>اختار باقتك</h2>
+<p>أربع باقات سداد للوحدة نفسها، كلها بمقدم 30,000 جنيه والإجمالي مليون. الفرق بينها في القسط الشهري وفي الدفعة اللي بتيجي آخر كل خمس سنين.</p>
+<table><tr><th style="width:18%">الباقة</th><th style="width:22%">القسط الأول</th><th style="width:22%">القسط سنة 20</th><th style="width:38%">الدفعة في آخر كل 5 سنين</th></tr><tr><td><b>الباقة 1</b></td><td>1,539</td><td>3,888</td><td>89,888 (الأخيرة 89,889)</td></tr><tr><td><b>الباقة 2</b></td><td>2,040</td><td>5,154</td><td>40,217 (الأخيرة 40,218)</td></tr><tr><td><b>الباقة 3</b></td><td>2,290</td><td>5,784</td><td>15,431 (الأخيرة 15,432)</td></tr><tr><td><b>الباقة 4</b></td><td>2,089</td><td>5,278</td><td>35,297 (الأخيرة 35,298)</td></tr></table>
+<p class="src">القسط يزيد 5% كل سنة على قسط السنة السابقة، ويُقرَّب لأقرب جنيه.</p>
+<p><a class="btn" href="packages.html">شوف جدول كل باقة</a></p>
+</div><h3 style="margin-top:22px">أولوية الاستلام</h3>
+<p>الأولوية في الاستلام لمن دفع أكثر فوق الأقساط المتفق عليها، والترتيب معلن ومكتوب في العقد.</p>
+<h3>محفظة الادخار</h3>
+<p>فائض مدفوعاتك بيتجمع في محفظة إلكترونية مع البنك، وفي آخر كل خمس سنين بيتخصم من الدفعة المستحقة عليك. مثال: لو عليك 25,000 جنيه والمحفظة وصلت 20,000، بتضيف 5,000 وخلاص.</p>
+<p class="src">المحفظة فكرة مطروحة في إطار الاتفاق مع البنك، ومش وعد مضمون، وتفاصيلها تتحدد في الاتفاق المكتوب.</p>
+<p class="src">السعر مليون جنيه ثابت، على 20 سنة، بدون فوائد، بعقد استصناع. الأرقام دي من خطة السداد المعتمدة، مش تقدير.</p>
+<script>
+(function(){
+  var PRICE=1000000, INST1=1539, CEIL=0.25, MININC=INST1/CEIL;
+  var f=function(n){return Math.round(n).toLocaleString('en-US');};
+  var btn=document.getElementById('calcBtn'), inc=document.getElementById('inc'), out=document.getElementById('calcOut');
+  if(!btn||!inc||!out) return;
+  function run(){
+    var v=Number(inc.value);
+    if(!v||v<=0){out.textContent='اكتب دخلك الأول.';return;}
+    var cap=v*CEIL;
+    var ok=INST1<=cap;
+    var html='<b>سقف 25% من دخلك = '+f(cap)+' جنيه في الشهر.</b><br>';
+    html+='أقل قسط في السنة الأولى 1,539 جنيه: '+(ok?'<b>داخل السقف.</b>':'<b>فوق السقف.</b>');
+    if(!ok){html+='<br>أقل دخل يمر على القسط الأول = '+f(MININC)+' جنيه في الشهر.';}
+    html+='<br>الفرق بين السقف والقسط = '+f(Math.abs(cap-INST1))+' جنيه في الشهر، وهو مكتوب قدامك ومش مخفي.';
+    html+='<br><span class="src">الحساب ده على القسط الأول بس. القسط بيزيد بعد كده، والتسجيل مش حجز.</span>';
+    out.innerHTML=html;
+  }
+  btn.addEventListener('click', run);
+  inc.addEventListener('keydown', function(e){ if(e.key==='Enter') run(); });
+})();
+</script>
+</section>
+
+
+<footer><div class="wrap">
+<p><b>نوج نوفا، إسكان رقمي</b>. صفحة عن فكرة قيد الدراسة، وليست إعلان بيع.</p>
+<p>لا تُعرض وحدات للبيع، ولا يُحصَّل أي مبلغ من أحد، ولا حجز، قبل استكمال الأرض والتمويل وترخيص البناء ومراجعة المحامي والمراجع الشرعي.</p>
+<p>ومراجعة المحامي لم تكتمل.</p>
+<p>جميع الحقوق محفوظة لشركة نوج نوفا.</p>
+<p>البريد: nognova.project@gmail.com</p>
+</div></footer>
+</body></html>

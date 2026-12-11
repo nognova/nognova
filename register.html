@@ -1,0 +1,158 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>سجّل اهتمامك - نوج نوفا</title>
+<style>
+:root{--ink:#14181f;--navy:#102A66;--org:#D4501E;--sand:#f7f4ee;--line:#dcd5c7;--mut:#5c5648;--ok:#1f6f4a}
+*{margin:0;padding:0;box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Kufi Arabic","Cairo",Tahoma,Arial,sans-serif;
+color:var(--ink);background:#fff;line-height:1.75;font-size:17px;position:relative}
+body::before{content:'';position:fixed;inset:0;background:url(logo.png) center 45%/min(78vw,520px) no-repeat;opacity:.10;pointer-events:none;z-index:0}
+main,header,footer,.hero{position:relative;z-index:1}
+.brand img{height:64px;width:auto;vertical-align:middle;margin:0}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+section#calc{padding:0 20px}
+section#calc table{table-layout:fixed;font-size:14px}
+section#calc table th,section#calc table td{padding:7px 5px;word-break:break-word}
+header{background:var(--navy);color:#fff;padding:8px 0 6px;position:sticky;top:0;z-index:9}
+header .wrap{display:flex;flex-direction:column;align-items:center;gap:4px}
+.brand{display:flex;align-items:center;justify-content:center;gap:10px;direction:rtl}
+.brand .bn,.brand .bt{font-weight:700;font-size:24px;letter-spacing:.2px;color:#fff;line-height:1.25}
+.brand img{height:64px;width:auto;flex:0 0 auto}
+@media (max-width:520px){
+ nav{white-space:normal;overflow:visible;text-align:center;line-height:1.9}
+ nav a{font-size:12.5px;margin:0 4px;display:inline-block}
+ .brand{gap:7px;flex-wrap:nowrap}
+ .brand .bn,.brand .bt{font-size:16px;white-space:nowrap}
+ .brand img{height:44px}
+}
+nav{max-width:100%;text-align:center;line-height:1.9;white-space:normal}
+nav a{color:#dfe6f7;text-decoration:none;font-size:14px;margin-inline-start:12px;display:inline-block}
+nav a:hover{color:#fff;text-decoration:underline}
+.hero{background:linear-gradient(180deg,#102A66,#1b3a86);color:#fff;padding:44px 0 38px}
+.hero h1{font-size:29px;line-height:1.45;margin-bottom:14px}
+.hero p{font-size:18px;color:#e7ecf9;margin-bottom:10px}
+.hero ol.alt{list-style:none;counter-reset:alt;margin:0 0 10px;padding:0}
+.hero ol.alt li{counter-increment:alt;position:relative;font-size:17px;line-height:1.75;color:#e7ecf9;padding:0 34px 0 0;margin-bottom:8px}
+.hero ol.alt li::before{content:counter(alt);position:absolute;right:0;top:1px;width:24px;height:24px;border-radius:50%;background:#c08a3e;color:#fff;font-weight:700;font-size:14px;line-height:24px;text-align:center}
+.oath{background:#fff7ee;border:1.5px solid var(--org);border-radius:12px;padding:14px 16px;color:#8a2b12;font-weight:700;margin:18px 0}
+.btn{display:inline-block;background:var(--org);color:#fff;text-decoration:none;padding:12px 22px;border-radius:10px;font-weight:700;margin:8px 8px 0 0}
+.btn.alt{background:transparent;border:1.5px solid #fff;color:#fff}
+main{padding:34px 0 10px}
+section{margin-bottom:38px}
+h2{font-size:23px;color:var(--navy);margin-bottom:14px;border-bottom:1.5px solid var(--line);padding-bottom:8px}
+h3{font-size:18px;color:var(--org);margin:18px 0 8px}
+p{margin-bottom:12px}
+ul,ol{margin:0 20px 14px 0}
+li{margin-bottom:7px}
+table{width:100%;border-collapse:collapse;margin:12px 0 16px;font-size:15px}
+th,td{border:1px solid var(--line);padding:9px 10px;text-align:right;vertical-align:top}
+th{background:var(--navy);color:#fff;font-weight:700}
+tr:nth-child(even) td{background:#faf8f4}
+.card{background:var(--sand);border-radius:12px;padding:16px 18px;margin-bottom:14px}
+.card h3{margin-top:0}
+.risk{border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:14px}
+.risk .tag{display:inline-block;font-size:13px;background:#eef2fb;color:var(--navy);border-radius:20px;padding:2px 10px;margin-inline-end:6px}
+.risk .who{font-size:15px;color:var(--ok);font-weight:700}
+.note{background:#eef2fb;border-right:4px solid var(--navy);padding:12px 14px;border-radius:8px;font-size:16px;margin:14px 0}
+.warn{background:#fdf1ec;border-right:4px solid var(--org);padding:12px 14px;border-radius:8px;font-size:16px;margin:14px 0}
+footer{background:#0d1f4a;color:#c9d4ec;padding:26px 0;font-size:15px;margin-top:30px}
+footer a{color:#fff}
+.k{font-weight:700;color:var(--navy)}
+.src{font-size:14px;color:var(--mut)}
+.specs{font-size:15px;color:var(--mut);margin-top:8px}
+</style></head><body>
+<header><div class="wrap"><div class="brand"><span class="bn">نوج نوفا</span><img src="logo.png" alt="نوج نوفا"><span class="bt">إسكان رقمي</span></div><nav><a href="index.html">الفكرة</a><a href="packages.html">الباقات</a><a href="risks.html">المخاطر</a><a href="exit.html">الخروج والاسترداد</a><a href="register.html" style=color:#fff>سجّل اهتمامك</a></nav></div></header>
+
+<div class="hero"><div class="wrap">
+<h1>سجّل اهتمامك</h1>
+<p>التسجيل مش حجز، ومفيش مبلغ بيتحصّل قبل ترخيص البناء. وبياناتك بتتحفظ عندنا في مكان واحد.</p>
+<div class="oath">التسجيل في هذه الصفحة ليس حجزًا، ولا يُحصَّل أي مبلغ قبل ترخيص البناء.</div>
+</div></div>
+<main><div class="wrap">
+<section>
+<h2>إيه اللي بنسأله، وليه</h2>
+<ul>
+<li><b>الاسم الكامل:</b> عشان نعرف ننادي عليك.</li>
+<li><b>رقم الموبايل:</b> قناة التواصل الوحيدة، ورقم الواتساب لو حبيت تدخل جروب المهتمين.</li>
+<li><b>المحافظة:</b> عشان نعرف إنت فين.</li>
+<li><b>لغة التواصل:</b> عربي أو إنجليزي.</li>
+<li><b>الدخل الشهري:</b> إلزامي، عشان فحص سقف 25% يحصل بدري، ومن غير مستندات.</li>
+<li><b>الضامن:</b> إلزامي، مش اختياري. لو مفيش ضامن، التسجيل بيتسجل بس الطلب مش مكتمل الأهلية.</li>
+<li><b>اختياري:</b> أهم حاجة تهمك.</li>
+<li><b>الرقم القومي مش مطلوب:</b> اتشال من النموذج مؤقتًا لحد ما نجاوب على السؤال القانوني، ومش بنجمعه دلوقتي.</li>
+</ul>
+<div class="note">بياناتك بتوصل على بريد المشروع nognova.project@gmail.com، ومحدش بيشوفها غير مالك المشروع، ومش بنشاركها مع أي حد، ومدة الاحتفاظ 24 شهرًا من آخر تواصل. وتقدر تطلب حذفها في أي وقت على نفس البريد.</div>
+</section>
+<section>
+<h2>الخطوة اللي بعد التسجيل</h2>
+<ol>
+<li>رسالة تأكيد على الموبايل فيها لينك جروب المهتمين.</li>
+<li>تتابع الحسابات الخمسة، وتكتب تعليق واحد بسؤال أو رأي.</li>
+<li>أي حد بيسأل «أحجز إزاي» بنرد عليه: التسجيل مش حجز، ومفيش مبلغ قبل الترخيص.</li>
+</ol>
+<form id="regForm" novalidate>
+<div class="card">
+<label for="f_name" style="font-weight:700">الاسم الكامل *</label>
+<input id="f_name" name="name" type="text" required style="width:100%;padding:11px 13px;border:1.5px solid #dcd5c7;border-radius:10px;font-family:inherit;font-size:17px;margin:6px 0 14px">
+<label for="f_phone" style="font-weight:700">رقم الموبايل (واتساب لو موجود) *</label>
+<input id="f_phone" name="phone" type="tel" inputmode="tel" required placeholder="01xxxxxxxxx" style="width:100%;padding:11px 13px;border:1.5px solid #dcd5c7;border-radius:10px;font-family:inherit;font-size:17px;margin:6px 0 14px">
+<label for="f_gov" style="font-weight:700">المحافظة *</label>
+<input id="f_gov" name="gov" type="text" required style="width:100%;padding:11px 13px;border:1.5px solid #dcd5c7;border-radius:10px;font-family:inherit;font-size:17px;margin:6px 0 14px">
+<label for="f_lang" style="font-weight:700">لغة التواصل</label>
+<select id="f_lang" name="lang" style="width:100%;padding:11px 13px;border:1.5px solid #dcd5c7;border-radius:10px;font-family:inherit;font-size:17px;margin:6px 0 14px">
+<option>عربي</option><option>إنجليزي</option></select>
+<label for="f_inc" style="font-weight:700">الدخل الشهري بالجنيه *</label>
+<input id="f_inc" name="income" type="number" inputmode="numeric" min="0" step="500" required style="width:100%;padding:11px 13px;border:1.5px solid #dcd5c7;border-radius:10px;font-family:inherit;font-size:17px;margin:6px 0 14px">
+<label for="f_gua" style="font-weight:700">هل فيه ضامن؟ *</label>
+<select id="f_gua" name="guarantor" required style="width:100%;padding:11px 13px;border:1.5px solid #dcd5c7;border-radius:10px;font-family:inherit;font-size:17px;margin:6px 0 8px">
+<option value="">اختر</option><option>أيوه</option><option>لا</option></select>
+<p class="src" style="margin:0 0 14px">الضامن شرط أهلية، مش اختياري: يغطي المتبقي كله، ودخله يغطي القسط داخل سقف 25%، والشخص الواحد يضمن وحدتين كحد أقصى. ولو اخترت «لا»، طلبك بيتسجل بس مش مكتمل الأهلية لحد ما يكون فيه ضامن.</p>
+<label for="f_note" style="font-weight:700">أهم حاجة تهمك (اختياري)</label>
+<textarea id="f_note" name="note" rows="3" style="width:100%;padding:11px 13px;border:1.5px solid #dcd5c7;border-radius:10px;font-family:inherit;font-size:17px;margin:6px 0 8px"></textarea>
+<button class="btn" type="submit" style="border:0;cursor:pointer;font-family:inherit;font-size:17px">جهّز رسالة التسجيل</button>
+<p class="src" style="margin-top:10px">الزرار بيفتح تطبيق البريد عندك وبيحط البيانات في رسالة جاهزة، وأنت اللي بتضغط إرسال. مفيش بيانات بتتبعت لوحدها.</p>
+</div>
+<div id="regOut" class="note" aria-live="polite" hidden></div>
+</form>
+<script>
+(function(){
+  var f=document.getElementById('regForm'); if(!f) return;
+  var out=document.getElementById('regOut');
+  f.addEventListener('submit', function(e){
+    e.preventDefault();
+    var g=function(id){return (document.getElementById(id).value||'').trim();};
+    if(!g('f_name')||!g('f_phone')||!g('f_gov')||!g('f_inc')||!g('f_gua')){
+      out.hidden=false; out.textContent='محتاج الاسم والموبايل والمحافظة والدخل، وتجاوب على سؤال الضامن.'; return;
+    }
+    var NL=String.fromCharCode(10);
+    var lines=['تسجيل اهتمام بمشروع نوج نوفا',
+      'الاسم: '+g('f_name'),
+      'الموبايل: '+g('f_phone'),
+      'المحافظة: '+g('f_gov'),
+      'لغة التواصل: '+g('f_lang'),
+      'الدخل الشهري: '+g('f_inc'),
+      'ضامن: '+g('f_gua'),
+      'ملاحظة: '+g('f_note'),'',
+      'أقر إن التسجيل مش حجز، وإن مفيش مبلغ بيتحصّل قبل ترخيص البناء.'];
+    var body=lines.join(NL);
+    var href='mailto:nognova.project@gmail.com?subject='+encodeURIComponent('تسجيل اهتمام - نوج نوفا')+'&body='+encodeURIComponent(body);
+    out.hidden=false;
+    var tail='الرسالة جاهزة. لو مافتحش بريدك، <a href="'+href+'">اضغط هنا لإرسالها</a>. وبعد الإرسال هتوصلك رسالة تأكيد على الموبايل.';
+    out.innerHTML = (g('f_gua')==='لا' ? '<b>طلبك مش مكتمل الأهلية:</b> الضامن شرط، مش اختياري، وبيتسجل بس مش بيتحسب طلب مكتمل لحد ما يكون فيه ضامن.<br><br>' : '') + tail;
+    window.location.href=href;
+  });
+})();
+</script>
+</section>
+</div></main>
+
+
+<footer><div class="wrap">
+<p><b>نوج نوفا، إسكان رقمي</b>. صفحة عن فكرة قيد الدراسة، وليست إعلان بيع.</p>
+<p>لا تُعرض وحدات للبيع، ولا يُحصَّل أي مبلغ من أحد، ولا حجز، قبل استكمال الأرض والتمويل وترخيص البناء ومراجعة المحامي والمراجع الشرعي.</p>
+<p>ومراجعة المحامي لم تكتمل.</p>
+<p>جميع الحقوق محفوظة لشركة نوج نوفا.</p>
+<p>البريد: nognova.project@gmail.com</p>
+</div></footer>
+</body></html>
